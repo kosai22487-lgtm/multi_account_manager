@@ -1,0 +1,7 @@
+# Chrome profiles (large files)
+profiles/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log

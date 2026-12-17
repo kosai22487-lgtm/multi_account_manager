@@ -1,0 +1,42 @@
+{
+  "app_name": "Multi Account Manager",
+  "version": "1.0.0",
+  "window_width": 1400,
+  "window_height": 900,
+  "grid_columns": 6,
+  "grid_rows": 5,
+  "max_accounts": 30,
+  "chrome_paths": {
+    "windows": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "windows_x86": "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
+    "mac": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "linux": "/usr/bin/google-chrome"
+  },
+  "profiles_dir": "profiles",
+  "platforms": [
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "url": "https://web.telegram.org/",
+      "color": "#0088cc"
+    },
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp",
+      "url": "https://web.whatsapp.com/",
+      "color": "#25D366"
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "url": "https://www.messenger.com/",
+      "color": "#0084FF"
+    },
+    {
+      "id": "line",
+      "name": "Line",
+      "url": "https://line.me/",
+      "color": "#00C300"
+    }
+  ]
+}
